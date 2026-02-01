@@ -9,13 +9,6 @@ const leaders = [
         bio: 'Possessing over 9 years of multifaceted expertise in performance marketing and analytics, cultivated through pivotal roles at industry leaders such as Reliance Retail Ventures, Farida Gupta, Stage3, and ET Medialabs.',
         quote: '"Every campaign is a custom strategy, optimized relentlessly for maximum impact."',
     },
-    {
-        name: 'Nitin Aggarwal',
-        accentColor: 'bg-warm-ochre',
-        linkedIn: 'https://www.linkedin.com/in/nitinagg96/',
-        bio: 'An alumnus of IIT-BHU, bringing 4 years of rich and results-oriented experience in performance marketing and analytics, honed through strategic roles at ET Medialabs, INDmoney, and other high-growth ventures.',
-        quote: '"Data tells the story, but insights drive the growth."',
-    },
 ];
 
 export default function Leadership() {
@@ -45,7 +38,7 @@ export default function Leadership() {
                     whileInView="visible"
                     viewport={{ once: true }}
                     transition={{ staggerChildren: 0.2 }}
-                    className="grid md:grid-cols-2 gap-8 text-left"
+                    className="max-w-2xl mx-auto text-left"
                 >
                     {leaders.map((leader) => (
                         <motion.article
